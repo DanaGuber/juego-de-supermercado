@@ -1,0 +1,9 @@
+# Manos al Carrito — dependencias
+# Python 3.10+ (probado con 3.10.9)
+pygame==2.6.1
+mediapipe==1.2.3
+numpy==2.2.6
+pillow==12.3.0
+
+# Nota: mediapipe instala opencv-contrib-python, que provee cv2.
+# No hace falta agregar opencv-python aparte.
